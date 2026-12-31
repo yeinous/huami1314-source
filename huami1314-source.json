@@ -1,8 +1,8 @@
 {
   "name": "huami1314 作品源",
   "identifier": "com.huami1314.source",
-  "subtitle": "huami1314 在 GitHub 发布的可侧载 iOS 应用",
-  "description": "Facet、GestaltX、Awe、MLoc 等应用的 AltStore/SideStore 源，安装包直链 GitHub Releases。",
+  "subtitle": "huami1314 在 GitHub 发布的可侧载 iOS 应用，自动跟踪更新",
+  "description": "Facet、GestaltX、Awe、MLoc 等应用的源，安装包直链 GitHub Releases，每日自动检查作者更新。",
   "iconURL": "https://avatars.githubusercontent.com/u/99124359?v=4",
   "website": "https://github.com/huami1314",
   "tintColor": "#7C5CFF",
@@ -19,7 +19,7 @@
       "versions": [
         {
           "version": "0.4.12",
-          "buildVersion": "13",
+          "buildVersion": "1",
           "date": "2026-12-31",
           "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.4.12/Facet_0.4.12.ipa",
           "size": 4251661,
@@ -43,8 +43,8 @@
       "versions": [
         {
           "version": "1.2.4",
-          "buildVersion": "12230121",
-          "date": "2026-12-31",
+          "buildVersion": "1",
+          "date": "2026-12-22",
           "downloadURL": "https://github.com/huami1314/GestaltX/releases/download/v1.2.4/GestaltX_1.2.4.ipa",
           "size": 7142403,
           "minOSVersion": "26.0"
@@ -67,8 +67,8 @@
       "versions": [
         {
           "version": "1.1.2",
-          "buildVersion": "4",
-          "date": "2026-12-31",
+          "buildVersion": "1",
+          "date": "2026-12-28",
           "downloadURL": "https://github.com/huami1314/Awe/releases/download/v1.1.2/Awe.ipa",
           "size": 8297361,
           "minOSVersion": "26.0"
@@ -91,8 +91,8 @@
       "versions": [
         {
           "version": "1.4",
-          "buildVersion": "43",
-          "date": "2026-12-31",
+          "buildVersion": "1",
+          "date": "2026-12-22",
           "downloadURL": "https://github.com/huami1314/mloc/releases/download/v1.4/MLoc.ipa",
           "size": 4095886,
           "minOSVersion": "26.0"
@@ -115,8 +115,8 @@
       "versions": [
         {
           "version": "0.2.1",
-          "buildVersion": "13",
-          "date": "2026-12-31",
+          "buildVersion": "1",
+          "date": "2026-12-26",
           "downloadURL": "https://github.com/huami1314/orca-ios/releases/download/v0.2.1/Orca-iOS-v0.2.1-unsigned.ipa",
           "size": 20966216,
           "minOSVersion": "26.0"
@@ -140,7 +140,7 @@
         {
           "version": "1.0",
           "buildVersion": "1",
-          "date": "2026-12-31",
+          "date": "2026-08-08",
           "downloadURL": "https://github.com/huami1314/DarkSpeed/releases/download/v1.0-1/DarkSpeed_1.0-1.ipa",
           "size": 951557,
           "minOSVersion": "16.0"
@@ -163,10 +163,34 @@
       "versions": [
         {
           "version": "0.1.2",
-          "buildVersion": "3",
-          "date": "2026-12-31",
+          "buildVersion": "1",
+          "date": "2026-12-16",
           "downloadURL": "https://github.com/huami1314/BattLab/releases/download/v0.1.2/BattLab_0.1.2.ipa",
           "size": 269082,
+          "minOSVersion": "16.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
+    },
+    {
+      "name": "微信实验室",
+      "bundleIdentifier": "com.huami.wclab",
+      "developerName": "huami",
+      "subtitle": "微信实验室",
+      "localizedDescription": "微信实验室",
+      "iconURL": "https://avatars.githubusercontent.com/u/99124359?v=4",
+      "tintColor": "#7C5CFF",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "2.0.6",
+          "buildVersion": "1",
+          "date": "2026-12-31",
+          "downloadURL": "https://github.com/huami1314/WCLab/releases/download/v2.0.6/WCLab_2.0.6.ipa",
+          "size": 1164982,
           "minOSVersion": "16.0"
         }
       ],
