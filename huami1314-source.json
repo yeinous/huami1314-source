@@ -1,0 +1,180 @@
+{
+  "name": "huami1314 作品源",
+  "identifier": "com.huami1314.source",
+  "subtitle": "huami1314 在 GitHub 发布的可侧载 iOS 应用",
+  "description": "Facet、GestaltX、Awe、MLoc 等应用的 AltStore/SideStore 源，安装包直链 GitHub Releases。",
+  "iconURL": "https://avatars.githubusercontent.com/u/99124359?v=4",
+  "website": "https://github.com/huami1314",
+  "tintColor": "#7C5CFF",
+  "apps": [
+    {
+      "name": "Facet",
+      "bundleIdentifier": "com.huami.facet",
+      "developerName": "huami",
+      "subtitle": "iOS 钱包卡面、状态栏与系统自定义工具",
+      "localizedDescription": "iOS 钱包卡面、状态栏与系统自定义工具",
+      "iconURL": "https://avatars.githubusercontent.com/u/99124359?v=4",
+      "tintColor": "#7C5CFF",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "0.4.12",
+          "buildVersion": "13",
+          "date": "2026-12-31",
+          "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.4.12/Facet_0.4.12.ipa",
+          "size": 4251661,
+          "minOSVersion": "16.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
+    },
+    {
+      "name": "GestaltX",
+      "bundleIdentifier": "com.huami.gestultx",
+      "developerName": "huami",
+      "subtitle": "MobileGestalt 编辑器：区域码、设备预设、备份",
+      "localizedDescription": "MobileGestalt 编辑器：区域码、设备预设、备份",
+      "iconURL": "https://avatars.githubusercontent.com/u/99124359?v=4",
+      "tintColor": "#7C5CFF",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.2.4",
+          "buildVersion": "12230121",
+          "date": "2026-12-31",
+          "downloadURL": "https://github.com/huami1314/GestaltX/releases/download/v1.2.4/GestaltX_1.2.4.ipa",
+          "size": 7142403,
+          "minOSVersion": "26.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
+    },
+    {
+      "name": "Awe",
+      "bundleIdentifier": "com.huami.awe",
+      "developerName": "huami",
+      "subtitle": "第三方抖音客户端",
+      "localizedDescription": "第三方抖音客户端",
+      "iconURL": "https://avatars.githubusercontent.com/u/99124359?v=4",
+      "tintColor": "#7C5CFF",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.1.2",
+          "buildVersion": "4",
+          "date": "2026-12-31",
+          "downloadURL": "https://github.com/huami1314/Awe/releases/download/v1.1.2/Awe.ipa",
+          "size": 8297361,
+          "minOSVersion": "26.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
+    },
+    {
+      "name": "MLoc",
+      "bundleIdentifier": "com.huami.mloc",
+      "developerName": "huami",
+      "subtitle": "设备定位模拟（gs-loc MITM）",
+      "localizedDescription": "设备定位模拟（gs-loc MITM）",
+      "iconURL": "https://avatars.githubusercontent.com/u/99124359?v=4",
+      "tintColor": "#7C5CFF",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.4",
+          "buildVersion": "43",
+          "date": "2026-12-31",
+          "downloadURL": "https://github.com/huami1314/mloc/releases/download/v1.4/MLoc.ipa",
+          "size": 4095886,
+          "minOSVersion": "26.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
+    },
+    {
+      "name": "Orca iOS",
+      "bundleIdentifier": "com.thm.orcaios",
+      "developerName": "huami",
+      "subtitle": "Orca 的 iPhone 客户端（社区维护）",
+      "localizedDescription": "Orca 的 iPhone 客户端（社区维护）",
+      "iconURL": "https://avatars.githubusercontent.com/u/99124359?v=4",
+      "tintColor": "#7C5CFF",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "0.2.1",
+          "buildVersion": "13",
+          "date": "2026-12-31",
+          "downloadURL": "https://github.com/huami1314/orca-ios/releases/download/v0.2.1/Orca-iOS-v0.2.1-unsigned.ipa",
+          "size": 20966216,
+          "minOSVersion": "26.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
+    },
+    {
+      "name": "DarkSpeed",
+      "bundleIdentifier": "com.huami.darkspeed",
+      "developerName": "huami",
+      "subtitle": "huami1314 的 iOS 工具",
+      "localizedDescription": "huami1314 的 iOS 工具",
+      "iconURL": "https://avatars.githubusercontent.com/u/99124359?v=4",
+      "tintColor": "#7C5CFF",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.0",
+          "buildVersion": "1",
+          "date": "2026-12-31",
+          "downloadURL": "https://github.com/huami1314/DarkSpeed/releases/download/v1.0-1/DarkSpeed_1.0-1.ipa",
+          "size": 951557,
+          "minOSVersion": "16.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
+    },
+    {
+      "name": "BattLab",
+      "bundleIdentifier": "com.huami.battlab",
+      "developerName": "huami",
+      "subtitle": "手机电池底层遥测体检，纯只读分析系统日志",
+      "localizedDescription": "手机电池底层遥测体检，纯只读分析系统日志",
+      "iconURL": "https://avatars.githubusercontent.com/u/99124359?v=4",
+      "tintColor": "#7C5CFF",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "0.1.2",
+          "buildVersion": "3",
+          "date": "2026-12-31",
+          "downloadURL": "https://github.com/huami1314/BattLab/releases/download/v0.1.2/BattLab_0.1.2.ipa",
+          "size": 269082,
+          "minOSVersion": "16.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
+    }
+  ],
+  "news": []
+}
